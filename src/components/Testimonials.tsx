@@ -59,8 +59,8 @@ const testimonials: Testimonial[] = [
 ];
 
 const avatarColors = [
-  'from-brand-500 to-violet-600',
-  'from-accent-500 to-rose-600',
+  'from-brand-500 to-teal-400',
+  'from-accent-500 to-rose-500',
   'from-emerald-500 to-teal-600',
   'from-yellow-400 to-orange-500',
   'from-blue-500 to-cyan-500',

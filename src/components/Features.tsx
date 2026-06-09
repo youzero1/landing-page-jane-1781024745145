@@ -14,7 +14,7 @@ const features: FeatureItem[] = [
     icon: BrainCircuit,
     title: 'AI-Powered Code Review',
     description: 'Our intelligent AI analyzes every pull request, catches bugs before they ship, and suggests improvements — automatically.',
-    gradient: 'from-brand-500 to-violet-600',
+    gradient: 'from-brand-500 to-teal-400',
     span: true,
   },
   {
@@ -33,7 +33,7 @@ const features: FeatureItem[] = [
     icon: GitMerge,
     title: 'Smart Integrations',
     description: 'Connect with GitHub, Jira, Slack, and 200+ tools in minutes with our native integrations.',
-    gradient: 'from-accent-400 to-rose-600',
+    gradient: 'from-accent-400 to-rose-500',
   },
   {
     icon: Shield,

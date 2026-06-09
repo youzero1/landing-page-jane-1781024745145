@@ -59,7 +59,7 @@ export default function HowItWorks() {
                   {/* Step number circle */}
                   <div className={`relative z-10 w-14 h-14 rounded-2xl ${step.bgColor} border ${step.borderColor} flex items-center justify-center mb-6`}>
                     <Icon className={`w-7 h-7 ${step.color}`} />
-                    <span className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-[#0d0d18] border border-white/10 text-[10px] font-bold text-slate-400 flex items-center justify-center">
+                    <span className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-[#071214] border border-white/10 text-[10px] font-bold text-slate-400 flex items-center justify-center">
                       {step.step.replace('0', '')}
                     </span>
                   </div>

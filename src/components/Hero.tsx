@@ -71,7 +71,7 @@ export default function Hero() {
           style={{ animationDelay: '0.4s' }}
         >
           <div className="relative gradient-border rounded-2xl glow animate-float">
-            <div className="bg-[#0d0d18] rounded-2xl overflow-hidden border border-white/5">
+            <div className="bg-[#071214] rounded-2xl overflow-hidden border border-white/5">
               {/* Fake browser bar */}
               <div className="flex items-center gap-2 px-4 py-3 border-b border-white/5 bg-white/[0.02]">
                 <div className="w-3 h-3 rounded-full bg-red-500/60" />

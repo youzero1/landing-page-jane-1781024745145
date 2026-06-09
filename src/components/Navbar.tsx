@@ -24,7 +24,7 @@ export default function Navbar() {
       className={clsx(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         scrolled
-          ? 'bg-[#0a0a0f]/90 backdrop-blur-md border-b border-white/5'
+          ? 'bg-[#050d0f]/90 backdrop-blur-md border-b border-white/5'
           : 'bg-transparent'
       )}
     >
@@ -75,7 +75,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {open && (
-        <div className="md:hidden bg-[#0d0d14] border-t border-white/5 px-6 py-4 flex flex-col gap-4">
+        <div className="md:hidden bg-[#071214] border-t border-white/5 px-6 py-4 flex flex-col gap-4">
           {links.map((link) => (
             <a
               key={link.label}

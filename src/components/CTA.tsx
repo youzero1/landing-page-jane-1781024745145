@@ -7,7 +7,7 @@ export default function CTA() {
         <div className="relative gradient-border rounded-3xl overflow-hidden">
           {/* Background glow */}
           <div className="absolute inset-0 bg-gradient-to-br from-brand-600/20 via-transparent to-accent-600/20" />
-          <div className="absolute inset-0 bg-[#0d0d18]/80" />
+          <div className="absolute inset-0 bg-[#071214]/80" />
 
           <div className="relative z-10 text-center py-20 px-8">
             <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-sm text-slate-400 mb-8">
