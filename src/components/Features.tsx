@@ -51,16 +51,16 @@ const features: FeatureItem[] = [
 
 export default function Features() {
   return (
-    <section id="features" className="py-24 relative">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-brand-900/10 to-transparent pointer-events-none" />
+    <section id="features" className="py-24 relative bg-slate-50">
+      <div className="absolute inset-0 bg-gradient-to-b from-white via-slate-50 to-white pointer-events-none" />
       <div className="max-w-6xl mx-auto px-6">
         {/* Section header */}
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-brand-400 uppercase tracking-widest">Features</span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mt-3 mb-4">
+          <span className="text-sm font-semibold text-brand-500 uppercase tracking-widest">Features</span>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
             Everything your team needs
           </h2>
-          <p className="text-slate-400 text-lg max-w-xl mx-auto">
+          <p className="text-slate-500 text-lg max-w-xl mx-auto">
             From code review to deployment, Lumina handles the entire lifecycle so you can focus on building.
           </p>
         </div>
@@ -73,7 +73,7 @@ export default function Features() {
               <div
                 key={feature.title}
                 className={clsx(
-                  'group relative bg-white/[0.03] border border-white/8 rounded-2xl p-6 hover:bg-white/[0.06] hover:border-white/15 transition-all duration-300 cursor-default',
+                  'group relative bg-white border border-slate-200 rounded-2xl p-6 hover:border-slate-300 hover:shadow-lg hover:shadow-slate-100 transition-all duration-300 cursor-default',
                   i === 0 && 'lg:col-span-1'
                 )}
               >
@@ -83,13 +83,13 @@ export default function Features() {
                 </div>
 
                 {/* Content */}
-                <h3 className="text-lg font-bold text-white mb-2">{feature.title}</h3>
-                <p className="text-slate-400 text-sm leading-relaxed">{feature.description}</p>
+                <h3 className="text-lg font-bold text-slate-900 mb-2">{feature.title}</h3>
+                <p className="text-slate-500 text-sm leading-relaxed">{feature.description}</p>
 
                 {/* Hover glow */}
                 <div className={clsx(
                   'absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none',
-                  `bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-[0.04]`
+                  `bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-[0.03]`
                 )} />
               </div>
             );

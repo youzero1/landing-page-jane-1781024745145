@@ -7,7 +7,7 @@ const steps = [
     title: 'Connect Your Stack',
     description:
       'Link your repositories, project management tools, and cloud infrastructure in under 5 minutes using our guided setup wizard.',
-    color: 'text-brand-400',
+    color: 'text-brand-500',
     bgColor: 'bg-brand-500/10',
     borderColor: 'border-brand-500/20',
   },
@@ -17,7 +17,7 @@ const steps = [
     title: 'Configure & Automate',
     description:
       'Set up AI-powered rules, deployment pipelines, and smart alerts tailored to your workflow. No YAML hell required.',
-    color: 'text-accent-400',
+    color: 'text-accent-500',
     bgColor: 'bg-accent-500/10',
     borderColor: 'border-accent-500/20',
   },
@@ -27,7 +27,7 @@ const steps = [
     title: 'Ship & Scale',
     description:
       'Watch your team velocity soar. Deploy with confidence, monitor in real-time, and scale without limits.',
-    color: 'text-emerald-400',
+    color: 'text-emerald-600',
     bgColor: 'bg-emerald-500/10',
     borderColor: 'border-emerald-500/20',
   },
@@ -35,14 +35,14 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="py-24">
+    <section id="how-it-works" className="py-24 bg-white">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-brand-400 uppercase tracking-widest">How It Works</span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mt-3 mb-4">
+          <span className="text-sm font-semibold text-brand-500 uppercase tracking-widest">How It Works</span>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
             Up and running in minutes
           </h2>
-          <p className="text-slate-400 text-lg max-w-xl mx-auto">
+          <p className="text-slate-500 text-lg max-w-xl mx-auto">
             No complex setup. No DevOps degree required. Just connect, configure, and ship.
           </p>
         </div>
@@ -59,13 +59,13 @@ export default function HowItWorks() {
                   {/* Step number circle */}
                   <div className={`relative z-10 w-14 h-14 rounded-2xl ${step.bgColor} border ${step.borderColor} flex items-center justify-center mb-6`}>
                     <Icon className={`w-7 h-7 ${step.color}`} />
-                    <span className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-[#071214] border border-white/10 text-[10px] font-bold text-slate-400 flex items-center justify-center">
+                    <span className="absolute -top-2 -right-2 w-5 h-5 rounded-full bg-white border border-slate-200 shadow-sm text-[10px] font-bold text-slate-500 flex items-center justify-center">
                       {step.step.replace('0', '')}
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold text-white mb-3">{step.title}</h3>
-                  <p className="text-slate-400 text-sm leading-relaxed max-w-xs mx-auto">{step.description}</p>
+                  <h3 className="text-xl font-bold text-slate-900 mb-3">{step.title}</h3>
+                  <p className="text-slate-500 text-sm leading-relaxed max-w-xs mx-auto">{step.description}</p>
                 </div>
               );
             })}

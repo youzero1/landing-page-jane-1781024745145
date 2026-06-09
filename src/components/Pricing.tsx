@@ -56,15 +56,15 @@ const plans: PricingPlan[] = [
 
 export default function Pricing() {
   return (
-    <section id="pricing" className="py-24 relative">
-      <div className="absolute inset-0 hero-glow opacity-50 pointer-events-none" />
+    <section id="pricing" className="py-24 relative bg-white">
+      <div className="absolute inset-0 hero-glow opacity-30 pointer-events-none" />
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-brand-400 uppercase tracking-widest">Pricing</span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mt-3 mb-4">
+          <span className="text-sm font-semibold text-brand-500 uppercase tracking-widest">Pricing</span>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
             Simple, transparent pricing
           </h2>
-          <p className="text-slate-400 text-lg max-w-xl mx-auto">
+          <p className="text-slate-500 text-lg max-w-xl mx-auto">
             No hidden fees. No surprises. Cancel anytime.
           </p>
         </div>
@@ -76,8 +76,8 @@ export default function Pricing() {
               className={clsx(
                 'relative rounded-2xl p-8 flex flex-col transition-all duration-300',
                 plan.highlighted
-                  ? 'bg-gradient-to-b from-brand-600/20 to-accent-500/10 border border-brand-500/40 scale-105 shadow-2xl shadow-brand-500/20'
-                  : 'bg-white/[0.03] border border-white/8 hover:bg-white/[0.06] hover:border-white/15'
+                  ? 'bg-gradient-to-b from-brand-500/10 to-accent-500/5 border border-brand-500/40 scale-105 shadow-2xl shadow-brand-500/10'
+                  : 'bg-slate-50 border border-slate-200 hover:bg-white hover:border-slate-300 hover:shadow-lg hover:shadow-slate-100'
               )}
             >
               {plan.highlighted && (
@@ -88,21 +88,21 @@ export default function Pricing() {
               )}
 
               <div className="mb-6">
-                <h3 className="text-lg font-bold text-white mb-1">{plan.name}</h3>
+                <h3 className="text-lg font-bold text-slate-900 mb-1">{plan.name}</h3>
                 <p className="text-slate-500 text-sm">{plan.description}</p>
               </div>
 
               <div className="mb-8">
-                <span className="text-5xl font-extrabold text-white">{plan.price}</span>
-                <span className="text-slate-500 ml-2 text-sm">/{plan.period}</span>
+                <span className="text-5xl font-extrabold text-slate-900">{plan.price}</span>
+                <span className="text-slate-400 ml-2 text-sm">/{plan.period}</span>
               </div>
 
               <ul className="flex flex-col gap-3 flex-1 mb-8">
                 {plan.features.map((f) => (
-                  <li key={f} className="flex items-center gap-3 text-sm text-slate-300">
+                  <li key={f} className="flex items-center gap-3 text-sm text-slate-600">
                     <div className={clsx(
                       'w-5 h-5 rounded-full flex items-center justify-center flex-shrink-0',
-                      plan.highlighted ? 'bg-brand-500/20 text-brand-400' : 'bg-white/5 text-slate-400'
+                      plan.highlighted ? 'bg-brand-500/15 text-brand-500' : 'bg-slate-200 text-slate-500'
                     )}>
                       <Check className="w-3 h-3" />
                     </div>
@@ -117,7 +117,7 @@ export default function Pricing() {
                   'block text-center py-3 rounded-xl font-semibold text-sm transition-all',
                   plan.highlighted
                     ? 'bg-gradient-to-r from-brand-500 to-accent-500 text-white hover:opacity-90 hover:scale-105'
-                    : 'border border-white/15 text-slate-300 hover:bg-white/5'
+                    : 'border border-slate-300 text-slate-600 hover:bg-slate-100'
                 )}
               >
                 {plan.cta}
@@ -126,7 +126,7 @@ export default function Pricing() {
           ))}
         </div>
 
-        <p className="text-center text-slate-600 text-sm mt-10">
+        <p className="text-center text-slate-400 text-sm mt-10">
           All plans include a 14-day free trial. No credit card required.
         </p>
       </div>

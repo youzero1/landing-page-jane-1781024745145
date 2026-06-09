@@ -5,16 +5,16 @@
   --color-brand-100: #ccfbef;
   --color-brand-200: #99f6e0;
   --color-brand-300: #5eead4;
-  --color-brand-400: #2dd4bf;
-  --color-brand-500: #14b8a6;
-  --color-brand-600: #0d9488;
-  --color-brand-700: #0f766e;
-  --color-brand-800: #115e59;
-  --color-brand-900: #134e4a;
+  --color-brand-400: #0d9488;
+  --color-brand-500: #0f766e;
+  --color-brand-600: #115e59;
+  --color-brand-700: #134e4a;
+  --color-brand-800: #0d3b37;
+  --color-brand-900: #082926;
 
-  --color-accent-400: #fb923c;
-  --color-accent-500: #f97316;
-  --color-accent-600: #ea580c;
+  --color-accent-400: #ea580c;
+  --color-accent-500: #c2410c;
+  --color-accent-600: #9a3412;
 
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -29,14 +29,14 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: #050d0f;
-  color: #f1f5f9;
+  background-color: #f8fafc;
+  color: #0f172a;
   margin: 0;
   padding: 0;
 }
 
 .gradient-text {
-  background: linear-gradient(135deg, #2dd4bf 0%, #f97316 100%);
+  background: linear-gradient(135deg, #0f766e 0%, #ea580c 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -52,7 +52,7 @@ body {
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  background: linear-gradient(135deg, #2dd4bf, #f97316);
+  background: linear-gradient(135deg, #0f766e, #ea580c);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
@@ -60,11 +60,11 @@ body {
 }
 
 .glow {
-  box-shadow: 0 0 60px 20px rgba(20, 184, 166, 0.15);
+  box-shadow: 0 0 60px 20px rgba(15, 118, 110, 0.12);
 }
 
 .hero-glow {
-  background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(20,184,166,0.25) 0%, transparent 60%);
+  background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(15,118,110,0.12) 0%, transparent 60%);
 }
 
 @keyframes float {
@@ -73,8 +73,8 @@ body {
 }
 
 @keyframes pulse-glow {
-  0%, 100% { opacity: 0.6; }
-  50% { opacity: 1; }
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
 }
 
 @keyframes slide-up {

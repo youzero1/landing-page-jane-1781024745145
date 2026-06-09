@@ -24,7 +24,7 @@ export default function Navbar() {
       className={clsx(
         'fixed top-0 left-0 right-0 z-50 transition-all duration-300',
         scrolled
-          ? 'bg-[#050d0f]/90 backdrop-blur-md border-b border-white/5'
+          ? 'bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm'
           : 'bg-transparent'
       )}
     >
@@ -34,7 +34,7 @@ export default function Navbar() {
           <div className="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-accent-500 flex items-center justify-center">
             <Zap className="w-4 h-4 text-white" />
           </div>
-          <span className="text-xl font-bold text-white">Lumina</span>
+          <span className="text-xl font-bold text-slate-900">Lumina</span>
         </a>
 
         {/* Desktop Links */}
@@ -43,7 +43,7 @@ export default function Navbar() {
             <a
               key={link.label}
               href={link.href}
-              className="text-slate-400 hover:text-white transition-colors text-sm font-medium"
+              className="text-slate-500 hover:text-slate-900 transition-colors text-sm font-medium"
             >
               {link.label}
             </a>
@@ -52,7 +52,7 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <div className="hidden md:flex items-center gap-3">
-          <a href="#" className="text-slate-400 hover:text-white text-sm font-medium transition-colors">
+          <a href="#" className="text-slate-500 hover:text-slate-900 text-sm font-medium transition-colors">
             Log in
           </a>
           <a
@@ -65,7 +65,7 @@ export default function Navbar() {
 
         {/* Mobile Menu Toggle */}
         <button
-          className="md:hidden text-slate-400 hover:text-white"
+          className="md:hidden text-slate-500 hover:text-slate-900"
           onClick={() => setOpen(!open)}
           aria-label="Toggle menu"
         >
@@ -75,12 +75,12 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {open && (
-        <div className="md:hidden bg-[#071214] border-t border-white/5 px-6 py-4 flex flex-col gap-4">
+        <div className="md:hidden bg-white border-t border-slate-200 px-6 py-4 flex flex-col gap-4 shadow-lg">
           {links.map((link) => (
             <a
               key={link.label}
               href={link.href}
-              className="text-slate-300 hover:text-white text-base font-medium transition-colors"
+              className="text-slate-600 hover:text-slate-900 text-base font-medium transition-colors"
               onClick={() => setOpen(false)}
             >
               {link.label}

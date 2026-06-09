@@ -69,15 +69,15 @@ const avatarColors = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="py-24 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-accent-500/5 to-transparent pointer-events-none" />
+    <section id="testimonials" className="py-24 relative overflow-hidden bg-slate-50">
+      <div className="absolute inset-0 bg-gradient-to-b from-white via-slate-50 to-white pointer-events-none" />
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
-          <span className="text-sm font-semibold text-brand-400 uppercase tracking-widest">Testimonials</span>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-white mt-3 mb-4">
+          <span className="text-sm font-semibold text-brand-500 uppercase tracking-widest">Testimonials</span>
+          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 mt-3 mb-4">
             Loved by engineering teams
           </h2>
-          <p className="text-slate-400 text-lg max-w-xl mx-auto">
+          <p className="text-slate-500 text-lg max-w-xl mx-auto">
             Join thousands of teams who ship better software, faster.
           </p>
         </div>
@@ -86,7 +86,7 @@ export default function Testimonials() {
           {testimonials.map((t, i) => (
             <div
               key={t.name}
-              className="bg-white/[0.03] border border-white/8 rounded-2xl p-6 flex flex-col gap-4 hover:bg-white/[0.06] hover:border-white/15 transition-all duration-300"
+              className="bg-white border border-slate-200 rounded-2xl p-6 flex flex-col gap-4 hover:border-slate-300 hover:shadow-lg hover:shadow-slate-100 transition-all duration-300"
             >
               {/* Stars */}
               <div className="flex gap-1">
@@ -96,16 +96,16 @@ export default function Testimonials() {
               </div>
 
               {/* Quote */}
-              <p className="text-slate-300 text-sm leading-relaxed flex-1">&ldquo;{t.quote}&rdquo;</p>
+              <p className="text-slate-600 text-sm leading-relaxed flex-1">&ldquo;{t.quote}&rdquo;</p>
 
               {/* Author */}
-              <div className="flex items-center gap-3 pt-2 border-t border-white/5">
+              <div className="flex items-center gap-3 pt-2 border-t border-slate-100">
                 <div className={`w-9 h-9 rounded-full bg-gradient-to-br ${avatarColors[i]} flex items-center justify-center text-xs font-bold text-white flex-shrink-0`}>
                   {t.avatar}
                 </div>
                 <div>
-                  <div className="text-sm font-semibold text-white">{t.name}</div>
-                  <div className="text-xs text-slate-500">{t.role} · {t.company}</div>
+                  <div className="text-sm font-semibold text-slate-900">{t.name}</div>
+                  <div className="text-xs text-slate-400">{t.role} · {t.company}</div>
                 </div>
               </div>
             </div>

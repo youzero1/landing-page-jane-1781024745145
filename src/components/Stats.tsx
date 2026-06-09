@@ -9,7 +9,7 @@ const stats: Stat[] = [
 
 export default function Stats() {
   return (
-    <section className="relative py-16 border-y border-white/5 bg-white/[0.02]">
+    <section className="relative py-16 border-y border-slate-200 bg-white">
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {stats.map((stat) => (
